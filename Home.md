@@ -1,4 +1,4 @@
-_On the click this area page is redirected, which gives details about the group._
+_On the click this page is redirected, which gives details about the group._
 
 About us
 
