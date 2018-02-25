@@ -1,5 +1,5 @@
-On the click this area page is redirected, which gives details about the group.
+_On the click this area page is redirected, which gives details about the group._
 
 About us
 
-********This is the area where we can write a brief about the go-mmt group.********
+**This is the area where we can write a brief about the go-mmt group.**
